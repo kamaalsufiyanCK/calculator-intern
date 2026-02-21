@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1 class="title">Image Gallery</h1>
+
+
+<div class="filters">
+  <button class="active" data-filter="all">All</button>
+  <button data-filter="nature">Nature</button>
+  <button data-filter="city">City</button>
+  <button data-filter="people">People</button>
+</div>
+
+
+<div class="gallery">
+  <div class="image nature"><img src="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?cs=srgb&dl=cascade-clouds-cool-wallpaper-210186.jpg&fm=jpg" alt=""></div>
+  <div class="image city"><img src="https://images.pexels.com/photos/443446/pexels-photo-443446.jpeg?cs=srgb&dl=daylight-forest-glossy-443446.jpg&fm=jpg" alt=""></div>
+  <div class="image people"><img src="https://www.pixelstalk.net/wp-content/uploads/2016/08/Best-Nature-Full-HD-Images-For-Desktop.jpg" alt=""></div>
+  <div class="image nature"><img src="https://wallpaperaccess.com/full/4723250.jpg" alt=""></div>
+  <div class="image city"><img src="https://images.pexels.com/photos/867092/pexels-photo-867092.jpeg?cs=srgb&dl=pexels-jahoo-867092.jpg&fm=jpg" alt=""></div>
+  <div class="image people"><img src="https://images.pexels.com/photos/669502/pexels-photo-669502.jpeg?cs=srgb&dl=pexels-goumbik-669502.jpg&fm=jpg" alt=""></div>
+</div>
+
+
+<div class="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-img" src="">
+  <div class="controls">
+    <button id="prev">&#10094;</button>
+    <button id="next">&#10095;</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
